@@ -1,4 +1,4 @@
-##Welcome to the WETS wiki
+## Welcome to the WETS wiki
 
 ### Status: March 2, 2025 (Leon)
 
