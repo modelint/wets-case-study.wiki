@@ -1,12 +1,12 @@
 Welcome to the WETS wiki!
 
-**_Status_**: March 2, 2025 (Leon)
+### Status: March 2, 2025 (Leon)
 
 We're just getting this started with a copied template from the Elevator Case Study.
 
 Eventually all this will be the WETS case study, so please ignore all the Elevator stuff for now.
 
-**Status**: March 19, 2025 (Mike)
+### Status: March 19, 2025 (Mike)
 
 I am starting the process of migrating this repository from the Elevator seed to the Water Elevation Transport System.
 
