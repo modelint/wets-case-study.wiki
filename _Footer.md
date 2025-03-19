@@ -1,1 +1,1 @@
-Copyright © Michael M. Lee and Paul Higham
+Copyright © Michael M. Lee
