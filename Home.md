@@ -8,5 +8,5 @@ Eventually all this will be the WETS case study, so please ignore all the Elevat
 
 ### Status: March 19, 2025 (Mike)
 
-I am starting the process of migrating this repository from the Elevator seed to the Water Elevation Transport System.
+I am starting the process of migrating this repository from the Elevator seed to the Water Elevation Transport System. This will be a WIP for awhile.
 
