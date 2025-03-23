@@ -19,7 +19,7 @@
 
 ### [[Elevator Subsystem]]
 
-#### [Elevator Class Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-diagram/ev-cd.pdf)
+#### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-im.pdf)
 
 #### Classes
 + [[Accessible Shaft Level]]
