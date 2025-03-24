@@ -31,18 +31,6 @@
 + [[Vessel]]
 + [[Waiting-Vessel]]
 + [[Wets]]
-+ [[Bank Level]]
-+ [[Bottom Bank Level]]
-+ [[Building]]
-+ [[Cabin]]
-+ [[Door]]
-+ [[Floor]]
-+ [[Floor Service]]
-+ [[Middle Bank Level]]
-+ [[Shaft]]
-+ [[Shaft Level]]
-+ [[Top Bank Level]]
-+ [[Transfer]]
 
 #### [Methods](https://github.com/modelint/elevator/tree/main/elevator-management/class-methods)
 
