@@ -22,6 +22,7 @@
 #### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-im.pdf)
 
 #### Classes
++ [[Assigned-Vessel]]
 + [[Culvert]]
 + [[Gate]]
 + [[Valve]]
