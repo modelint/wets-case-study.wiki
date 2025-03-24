@@ -25,6 +25,7 @@
 + [[Culvert]]
 + [[Gate]]
 + [[Valve]]
++ [[Vessel]]
 + [[Bank Level]]
 + [[Bottom Bank Level]]
 + [[Building]]
