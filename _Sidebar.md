@@ -23,7 +23,7 @@
 
 #### Classes
 + [[Culvert]]
-+ [[Bank]]
++ [[Valve]]
 + [[Bank Level]]
 + [[Bottom Bank Level]]
 + [[Building]]
