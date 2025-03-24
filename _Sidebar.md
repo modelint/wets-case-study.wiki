@@ -25,6 +25,7 @@
 + [[Assigned-Vessel]]
 + [[Culvert]]
 + [[Gate]]
++ [[Transit-Lane]]
 + [[Valve]]
 + [[Vessel]]
 + [[Waiting-Vessel]]
