@@ -5,7 +5,7 @@ A water elevation transit system (WETS) enables the transit of water vessels thr
 ### Non Referential Attributes
 
 #### - Name
-An alpha-numeric string that uniquely identifies the culvert.
+An alpha-numeric string that uniquely identifies the Water Elevation Transit System.
 
 **Type:** Wets Name
 
