@@ -4,12 +4,12 @@ A gate can be opened or closed to allow the water level between gates to be cont
 
 ### Non Referential Attributes
 
-####- Name
+#### - Name
 An alpha-numeric string that uniquely identifies the gate.
 
 **Type:** Gate Name
 
-####- Status
+#### - Status
 An indication of the operational state of the gate.
 
 **Type:** Enumeration (Open, Opening, Closed, Closing)
