@@ -27,6 +27,7 @@
 + [[Gate]]
 + [[Valve]]
 + [[Vessel]]
++ [[Waiting-Vessel]]
 + [[Bank Level]]
 + [[Bottom Bank Level]]
 + [[Building]]
