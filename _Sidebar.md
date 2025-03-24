@@ -5,7 +5,7 @@
 
 ---
 
-## Elevator Management Domain
+## Water Elevation Transport System Domain (WIP)
 
 #### [[Document Register]]
 
@@ -17,7 +17,7 @@
 
 ---
 
-### [[Elevator Subsystem]]
+### [[Wets Subsystem]]
 
 #### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-im.pdf)
 
