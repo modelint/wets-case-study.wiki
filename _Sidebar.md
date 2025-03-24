@@ -22,7 +22,7 @@
 #### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-im.pdf)
 
 #### Classes
-+ [[Accessible Shaft Level]]
++ [[Gate]]
 + [[Bank]]
 + [[Bank Level]]
 + [[Bottom Bank Level]]
