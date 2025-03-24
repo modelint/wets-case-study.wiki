@@ -26,6 +26,7 @@
 + [[Culvert]]
 + [[Gate]]
 + [[Transit-Lane]]
++ [[Transit-Lane-Gate]]
 + [[Valve]]
 + [[Vessel]]
 + [[Waiting-Vessel]]
