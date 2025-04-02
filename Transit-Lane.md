@@ -8,8 +8,8 @@ An alpha-numeric string that uniquely identifies the Transit Lane.
 
 **Type:** Transit Lane Name
 
-#### -Previous transfer water level
-Identifies the level of water in the Transit Lane after the previous transfer.
+#### -Last transfer direction
+Identifies the direction of the last transfer done in this Transit Lane. This determines the level of water in the Transit Lane after the previous transfer.
 
 **Type:** Enumeration (High, Low)
 
