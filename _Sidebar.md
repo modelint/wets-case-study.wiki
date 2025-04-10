@@ -19,7 +19,7 @@
 
 ### [[Wets Subsystem]]
 
-#### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-im.pdf)
+#### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-fl.pdf)
 
 #### Classes
 + [[Assigned-Vessel]]
