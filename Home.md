@@ -10,3 +10,6 @@ Eventually all this will be the WETS case study, so please ignore all the Elevat
 
 I am starting the process of migrating this repository from the Elevator seed to the Water Elevation Transport System. This will be a WIP for awhile.
 
+### Status: April 15, 2025 (Mike)
+
+Taxes paid and the class diagram text and graphical layout files successfuly completed. Time to work on the application behavior now. Beware, Wiki still a mess with both WETS and ELEVATOR items in it.
