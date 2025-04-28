@@ -56,25 +56,25 @@
 
 
 
-#### Lifecycle State Machines
+#### Class State Models
 
 #### [Wets](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf)
 
-#### [[Transit Lane]]
+#### [Transit Lane]
 
-#### [[Transit Lane Gate]]
+#### [Transit Lane Gate]
 
 ---
 
 ## Eternal Domains
 
-#### [[Vessel]]
+#### [Vessel]
 
-#### [[Gate]]
+#### [Gate]
 
-#### [[Culvert]]
+#### [Culvert]
 
-#### [[Valve]]
+#### [Valve]
 
 ---
 
