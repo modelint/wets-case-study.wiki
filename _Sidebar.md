@@ -54,32 +54,27 @@
 
 #### [Wets Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-ocm.pdf)
 
-#### Assigner State Machines
 
-#### [R53/Shaft](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/R53-assigner/R53-smd.pdf)
 
 #### Lifecycle State Machines
 
-#### [Door](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/door/door-smd.pdf)
+#### [Wets](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf)
 
-#### [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/accessible-shaft-level/asl-smd.pdf)
+#### [Transit Lane]()
 
-#### [Cabin](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/cabin/cabin-smd.pdf)
-
-#### [Floor Service](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/floor-service/floor-service-cd.pdf)
-
-#### [Transfer](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/transfer/transfer-cd.pdf)
+#### [Transit Lane Gate]()
 
 ---
 
-## Supporting Domains
+## EXternal Domains
 
-#### [[UI domain]]
+#### [[Vessel]]
 
-#### [[Transport domain]]
+#### [[Gate]]
 
-#### [[Signal IO domain]]
+#### [[Culvert]]
+
+#### [[Valve]]
 
 ---
 
-### [[Resources]]
