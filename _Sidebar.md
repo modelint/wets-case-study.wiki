@@ -60,13 +60,13 @@
 
 #### [Wets](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf)
 
-#### [Transit Lane]()
+#### [[Transit Lane]]
 
-#### [Transit Lane Gate]()
+#### [[Transit Lane Gate]]
 
 ---
 
-## EXternal Domains
+## Eternal Domains
 
 #### [[Vessel]]
 
