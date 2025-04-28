@@ -19,7 +19,7 @@
 
 ### [[Wets Subsystem]]
 
-#### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-fl.pdf)
+#### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-im.pdf)
 
 #### Classes
 + [[Assigned-Vessel]]
@@ -52,7 +52,7 @@
 
 ### Behavior
 
-### [Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/collaboration-diagram/class-collaboration-diagram.pdf)
+#### [Wets Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-ocm.pdf)
 
 #### Assigner State Machines
 
