@@ -11,7 +11,9 @@
 
 ### Technical Notes Here
 
-#### [1 Simple WETS Requirements](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/wets.mint.tn.1.pdf)
+#### [1 Simple WETS Requirements-Part1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.1.pdf)
+
+#### [2 Simple WETS Requirements-Part2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tb.2.pdf)
 
 ---
 
