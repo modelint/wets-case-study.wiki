@@ -11,9 +11,7 @@
 
 ### Technical Notes Here
 
-#### [5 Floor search algorithm](https://github.com/modelint/elevator/blob/main/technical-notes/tn_5_Floor_search_algorithm.pdf)
-
-#### [6 Bank select algorithm](https://github.com/modelint/elevator/blob/main/technical-notes/tn_6_Bank_select_algorithm.pdf)
+#### [1 Simple WETS Requirements](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/wets.mint.tn.1.pdf)
 
 ---
 
