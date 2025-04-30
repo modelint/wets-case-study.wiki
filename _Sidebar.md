@@ -13,7 +13,9 @@
 
 #### [1 Simple WETS Requirements-Part1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.1.pdf)
 
-#### [2 Simple WETS Requirements-Part2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tb.2.pdf)
+#### [2 Simple WETS Requirements-Part2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.2.pdf)
+
+#### [3 Simple WETS Requirements-Part3](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.3.pdf)
 
 ---
 
