@@ -21,7 +21,7 @@
 
 ### [[Wets Subsystem]]
 
-#### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-im.pdf)
+#### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-im.pdf)
 
 #### Classes
 + [[Assigned-Vessel]]
@@ -52,7 +52,7 @@
 
 ### Behavior
 
-#### [Wets Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/wets-ocm.pdf)
+#### [Wets Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf)
 
 
 
