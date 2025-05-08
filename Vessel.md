@@ -13,7 +13,7 @@ An alpha-numeric string, assigned by the vessel registration authority, that uni
 
 Indicates which direction the Vessel wants to traverse the Water Elevation Transport System.
 
-**Type:** Enumeration (Up, Down) 
+**Type:** Enumeration (up, down) 
 
 ### Identifiers
 1. Registration

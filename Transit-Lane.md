@@ -11,7 +11,7 @@ An alpha-numeric string that uniquely identifies the Transit Lane.
 #### -Last transfer direction
 Identifies the direction of the last transfer done in this Transit Lane. This determines the level of water in the Transit Lane after the previous transfer.
 
-**Type:** Enumeration (Up, Down)
+**Type:** Enumeration (up, down)
 
 ### Identifiers
 1. Name
