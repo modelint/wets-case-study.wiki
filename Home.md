@@ -13,3 +13,6 @@ Taxes paid and the class diagram text and graphical layout files successfuly com
 
 ### Status: April 29, 2025 (Mike)
 Almost completed the first state model (Wets class). Still need to do layout file and transition table, but have enough completed to get some feedback. Incrementally moving forward! Beware, Wiki still a mess with both WETS and ELEVATOR items are still intermixed in it.
+
+### Status: May 8, 2025 (Mike)
+Completed the first state model (Wets class). Sending system out for preliminary sanity review.
