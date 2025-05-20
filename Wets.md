@@ -9,10 +9,10 @@ An alpha-numeric string that uniquely identifies the Water Elevation Transit Sys
 
 **Type:** Wets Name
 
-#### - Last arrival time
-This is the time, in Unix Epoc Time, the most recent Waiting Vessel requested a transfer. It is used to disambiguate the Arrival time attribute of the next Waiting Vessel in case it arrives within a second of the previous one. 
+#### - Last waiting position
+This is the waiting position allocated to the last waiting vessel to be created. It is incremented before creating each waiting vessel and set to zero when there are no waiting vessels.
 
-**Type:** Positive, non-zero integer
+**Type:** Positive integer
 
 ### Identifiers
 

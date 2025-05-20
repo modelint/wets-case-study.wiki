@@ -3,12 +3,12 @@ This is a Vessel that has requested a transfer through the Water Elevation Trans
 
 ### Non Referential Attributes
 
-#### -Arrival Time
-This is the Unix Epoc Time the Water Elevation Transfer System received the transfer request from this Vessel. If multiple Vessel transfer requests are received by the Water Elevation Transfer System, they are adjusted so Arrival Times are unique.
+#### -Waiting position
+The Wets class has a counter that gets incremented each time a new transit request is received. That counter is assigned to this attribute when the request is received and no transit late is available, which necessitates the creation of a waiting vessel. This attributr serves to order the waiting vessels so a first-come-first-serve allocation of transit lanes can be effected.
 
-**Type:** Positive, non-zero integer
+**Type:** Positive integer
 
 ### Identifiers
 1. Registration
-2. Arrival time
+2. Waiting position
 
