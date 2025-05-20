@@ -3,7 +3,7 @@ A Vessel is a registered water craft that can move itself through a Transit Lane
 
 ### Non Referential Attributes
 
-**- Registration**
+**- License**
 
 An alpha-numeric string, assigned by the vessel registration authority, that uniquely identifies the Vessel.
 
@@ -16,4 +16,4 @@ Indicates which direction the Vessel wants to traverse the Water Elevation Trans
 **Type:** Enumeration (up, down) 
 
 ### Identifiers
-1. Registration
+1. License
