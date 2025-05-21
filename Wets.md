@@ -7,7 +7,7 @@ A water elevation transit system (WETS) enables the transit of water vessels thr
 #### - Name
 An alpha-numeric string that uniquely identifies the Water Elevation Transit System.
 
-**Type:** Wets Name
+**Type:** String
 
 #### - Last waiting position
 This is the waiting position allocated to the last waiting vessel to be created. It is incremented before creating each waiting vessel and set to zero when there are no waiting vessels.

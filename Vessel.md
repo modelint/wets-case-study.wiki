@@ -7,7 +7,7 @@ A Vessel is a registered water craft that can move itself through a Transit Lane
 
 An alpha-numeric string, assigned by the vessel registration authority, that uniquely identifies the Vessel.
 
-**Type:** Vessel Registration 
+**Type:** String 
 
 **- Transfer direction**
 
