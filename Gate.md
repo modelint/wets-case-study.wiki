@@ -1,4 +1,4 @@
-A gate can be opened or closed to allow the water level between gates to be controlled and to allow vessels to move through a transit lave
+A gate can be opened or closed to allow the water level between gates to be controlled and to allow vessels to move through a transit lane.
 
 
 
@@ -7,7 +7,7 @@ A gate can be opened or closed to allow the water level between gates to be cont
 #### - Name
 An alpha-numeric string that uniquely identifies the gate.
 
-**Type:** Gate Name
+**Type:** String
 
 #### - Status
 An indication of the operational state of the gate.

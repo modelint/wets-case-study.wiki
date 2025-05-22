@@ -9,6 +9,6 @@ Indicates the step the vessel is taking in its traversal of the Water Elevation 
 **Type:** Enumeration (moving, secured)
 
 ### Identifiers
-1. Registration
+1. Vessel license
 2. Transit lane
 

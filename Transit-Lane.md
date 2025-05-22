@@ -6,7 +6,7 @@ This is one, of possibly many, pathways through a Water Elevation Transfer Syste
 #### -Name
 An alpha-numeric string that uniquely identifies the Transit Lane.
 
-**Type:** Transit Lane Name
+**Type:** String
 
 #### -Last transfer direction
 Identifies the direction of the last transfer done in this Transit Lane. This determines the level of water in the Transit Lane after the previous transfer.

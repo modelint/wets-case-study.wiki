@@ -3,11 +3,11 @@ A Transit Lane Gate is an instance of a Gate that is configured to be in a speci
 
 ### Non Referential Attributes
 
-**- Position**
+**- Transit position**
 
 The position of this gate in the sequence of gates in the associated Transit Lane. The N gates in a Transit Lane are configuted to be from 1 to N with 1 being the gate at the low end of the Wets and the N being the one at the high end.
 
-**Type:** Non-zero, positive integer 
+**Type:** Positive integer 
 
 
 ### Identifiers

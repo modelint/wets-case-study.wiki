@@ -4,7 +4,7 @@ A culvert is a water passage way (e.g., large concrete or metal pipe) that runs 
 #### - Name
 An alpha-numeric string that uniquely identifies the culvert.
 
-**Type:** Culvert Name
+**Type:** String
 
 
 

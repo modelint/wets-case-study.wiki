@@ -7,7 +7,7 @@ A valve controls the flow of water through a Culvert. It can be intructed to ope
 #### - Name
 An alpha-numeric string that uniquely identifies the culvert.
 
-**Type:** Valve Name
+**Type:** String
 
 #### - Status
 An indication of the operational state of the valve.
