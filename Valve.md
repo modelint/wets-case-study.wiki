@@ -1,7 +1,6 @@
 A valve controls the flow of water through a Culvert. It can be intructed to open or close.
 
 
-
 ### Non Referential Attributes
 
 #### - Name

@@ -12,4 +12,4 @@ The position of this gate in the sequence of gates in the associated Transit Lan
 
 ### Identifiers
 1. Gate
-2. Transit lane + Position
+2. Transit lane + Transit position
