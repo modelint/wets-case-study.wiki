@@ -6,41 +6,33 @@ For tracking and reference purposes, every document has a unique document identi
 
 To make the table easy to read in this wiki we show only the document number (#) and not the full document id. 
 
-The prefix for all documents in the Dataflow Semantics Subsystem is:  `mint.dataflow.<doc_type>.<num>`
+The prefix for all documents in the WETS (Water Elevation Transport System) Case Study is:  `mint.wets.<doc_type>.<num>`
 
-In Executable UML we split a domain into one or more subsystems. The Data Flow Semantics domain is fairly small so it is represented by a single subsystem with the same name.
-
-So, in the title block of a Technical Document document type, the full document id would be: `mint.elevator3.td.2` for the Elevator Subsystem Class Model.
+The available "doc_type" values are Technical Note (tn) and Technical Document (td). So the first Technical note in the Wets Case Study would have a document identifier of: `mint.wets.tn.1` and so forth.
 
 ## Technical Notes
 
 Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
 
-| #   | Title | Author | Creation | Modification | Version | Native |
-| :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 5   | [Floor search algorithm](https://github.com/modelint/elevator/blob/main/technical-notes/tn_5_Floor_search_algorithm.pdf) | Leon Starr | 1999-12-21 | 1999-12-21 | 1.3.0 | PDF | 
-| 6   | [Bank select algorithm](https://github.com/modelint/elevator/blob/main/technical-notes/tn_6_Bank_select_algorithm.pdf) | Leon Starr | 2004-1-23 | 2004-1-23 | 1.0.0 | PDF |  
-
-
+| #   | Title | Author | Source | Display |
+| :-: | :---- | :----- | :------- | :----------- |
+| tn.1   | [Simple Wets Requirements Part 1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.1.pdf) | Mike Lee | Keynote | PDF |
+| tn.2   | [Simple Wets Requirements Part 2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.2.pdf) | Mike Lee | Keynote | PDF | 
+| tn.3   | [Simple Wets Requirements Part 3](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.3.pdf) | Mike Lee | Keynote | PDF | 
      
 
 ## Technical Documents
 
-Documents under formal review. Typically these are incorporated into code artifacts.
+Documents are under formal review. Typically these are incorporated into code artifacts.
 
 For class models, the **Other** column shows the relationship numbering range.
 
-| #   | Title | Author | Creation | Modification | Version | Native | Other |
-| :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | [Elevator Subsystem <br> Class Model](https://github.com/modelint/elevator/tree/main/elevator-management/class-diagram) | Leon Starr | 2018-5-21 | 2022-1-23 | 3.2.2 | Flatland | 1-99
-| 2   | [Accessible Shaft Level <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/accessible-shaft-level) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.3 | Flatland | 
-| 3   | [Floor Service <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/floor-service) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.1 | Flatland | 
-| 4   | [Transfer <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/transfer) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.3.2 | Flatland | 
-| 6   | [Cabin State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/cabin) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.1.2 | Flatland |
-| 8   | [Domain Diagram](https://github.com/modelint/elevator/blob/main/td-8-domain-diagram.pdf) | Leon Starr | 2017-6-28 | 2017-6-28 | 3.2.4 | PDF |  
-| 10   | [R53 / Shaft Multiple Assigner <br> State Machine Diagram](https://github.com/modelint/elevator/tree/main/elevator-management/state-models/R53-assigner) | Leon Starr | 2019-5-12 | 2019-5-12 | 3.2.4 | Flatland | 
-| 12   | [Elevator Management <br> Class Collaboration Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/collaboration-diagram/class-collaboration-diagram.pdf) | Leon Starr | 2018-6-21 | 2018-6-21 | 3.2.3 | PDF | 
-
+| #   | Title | Author | Source | Display |
+| :-: | :---- | :----- | :------- | :----------- |
+| td.1   | [Wets Class Information Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-im.pdf) | Mike Lee | .xcm text file | PDF |
+| td.2   | [Wets Class Communication Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) | Mike Lee | Keynote | PDF | 
+| td.3   | [Wets State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf) | Mike Lee | Keynote | PDF | 
+| td.4   | [Transit Lane State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane/TransitLaneStateModel.pdf) | Mike Lee | Keynote | PDF | 
 
 
   
