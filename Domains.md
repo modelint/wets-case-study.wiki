@@ -1,1 +1,0 @@
-Here is the [domain diagram](https://github.com/modelint/elevator/blob/main/td-8-domain-diagram.pdf) for the Elevator 3 Case Study.

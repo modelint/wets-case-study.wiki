@@ -5,21 +5,21 @@
 
 ---
 
-## Water Elevation Transport System Domain (WIP)
+## Water Elevation Transport System (WETS) Domain
 
 #### [[Document Register]]
 
-### Technical Notes Here
+### Preliminary Requirements
 
-#### [1 Simple WETS Requirements-Part1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.1.pdf)
+#### [Simple WETS Requirements-Part1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.1.pdf)
 
-#### [2 Simple WETS Requirements-Part2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.2.pdf)
+#### [Simple WETS Requirements-Part2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.2.pdf)
 
-#### [3 Simple WETS Requirements-Part3](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.3.pdf)
+#### [Simple WETS Requirements-Part3](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.3.pdf)
 
 ---
 
-### [[Wets Subsystem]]
+### WETS Information
 
 #### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-im.pdf)
 
@@ -50,7 +50,7 @@
 
 ---
 
-### Behavior
+### WETS Behavior
 
 #### [Wets Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf)
 
