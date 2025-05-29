@@ -5,9 +5,10 @@ A water elevation transit system (WETS) enables the transit of water vessels thr
 This class is responsible for managing requests from Vessels for service. A Vessel can request a transit through the system or cancel a requested transit through the system. In that capacity it supports the following behavior:
 
 * When a Vessel request a transit, Wets will create a new Vessel instance and an associated Waiting or Assigned subtype Vessel and initiate a transit when a Transit Lane is available.
-* When a Vessel requests a cancel transit, and its requested transit has not been initiated yet, it will be deleted from the system. Initiated transits cannot be canceled.
+* When a Vessel requests a cancel transit, and its requested transit has not been initiated yet, Wets deletes the Vessel and its associated Waiting Vessel subtype classes from the system. Initiated transits cannot be canceled.
+* When a Vessel completes a transit, Wets deletes the Vessel and its associated Assigned Vessel subtype classes from the system.
 
-See [Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf)
+See [Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) and [Wets State model] (https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf)
 
 ### Non Referential Attributes
 
