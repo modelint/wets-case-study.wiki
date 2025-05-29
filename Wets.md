@@ -8,7 +8,7 @@ This class is responsible for managing requests from Vessels for service. A Vess
 * When a Vessel requests a cancel transit, and its requested transit has not been initiated yet, Wets deletes the Vessel and its associated Waiting Vessel subtype classes from the system. Initiated transits cannot be canceled.
 * When a Vessel completes a transit, Wets deletes the Vessel and its associated Assigned Vessel subtype classes from the system.
 
-See [Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) and [Wets State model] (https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf)
+See [Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) and [Wets State model](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf)
 
 ### Non Referential Attributes
 

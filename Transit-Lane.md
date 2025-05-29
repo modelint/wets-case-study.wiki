@@ -4,7 +4,7 @@ This is one, of possibly many, pathways through a Water Elevation Transfer Syste
 
 This class is responsible for adjusting the water levels between gates, prior to initiating a transit, if that is necessary. When the water levels are correct, the Transit Lane asks each Transit Lane Gate in sequence, from first to last, to transfer the vessel past it. The gates report back transfer completions. When the Vessel has transfered past the last gate, the Transit Lane informs Wets that This Vessel's transit has been completed.
 
-See [Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) and [Transit Lane State Model] (https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane/TransitLaneStateModel.pdf)
+See [Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) and [Transit Lane State Model](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane/TransitLaneStateModel.pdf)
 
 ### Non Referential Attributes
 
