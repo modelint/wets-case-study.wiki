@@ -2,10 +2,10 @@ A water elevation transit system (WETS) enables the transit of water vessels thr
 
 **Behavior**
 
-This class is responsible for managing requests from a Vessels for service. A vessel can request a transit or cancel a transit. It that capacity it supports the following behavior:
+This class is responsible for managing requests from Vessels for service. A Vessel can request a transit through the system or cancel a requested transit through the system. In that capacity it supports the following behavior:
 
 * When a Vessel request a transit, Wets will create a new Vessel instance and an associated Waiting or Assigned subtype Vessel and initiate a transit when a Transit Lane is available.
-* When a Vessel requests a cancel transit, and its requested transit has not been initiated yet, it will be deleted. Initiated transits cannot be canceled.
+* When a Vessel requests a cancel transit, and its requested transit has not been initiated yet, it will be deleted from the system. Initiated transits cannot be canceled.
 
 ### Non Referential Attributes
 
