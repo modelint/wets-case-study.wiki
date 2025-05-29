@@ -1,5 +1,9 @@
 This is one, of possibly many, pathways through a Water Elevation Transfer System. It consists of a sequence of gates which are used to control the water level between gates and thereby allow vessels to traverse the Transit Lane.
 
+**Behavior**
+
+This class is responsible for adjusting the water levels between gates, prior to initiating a transit, if that is necessary. When the water levels are correct, the Transit Lane asks each Transit Lane Gate in sequence, from first to last, to move the vessel past it. When the Vessel has moved past the last gate, the Transit Lane informs Wets that This Vessel's transit is has been completed.
+
 ### Non Referential Attributes
 
 #### -Name
