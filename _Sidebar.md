@@ -58,7 +58,7 @@
 
 #### Class State Models
 
-#### [Wets](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf)
+#### [Wets](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/wets/WetsStateModel.pdf)
 
 #### [Transit Lane](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane/TransitLaneStateModel.pdf)
 
