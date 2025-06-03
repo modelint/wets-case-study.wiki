@@ -62,7 +62,7 @@
 
 #### [Transit Lane](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane/TransitLaneStateModel.pdf)
 
-#### [Transit Lane Gate]
+#### [Transit Lane Gate](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane-gate/TransitLaneGateStateModel.pdf)
 
 ---
 
