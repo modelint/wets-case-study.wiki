@@ -37,7 +37,7 @@
 #### [Methods](https://github.com/modelint/elevator/tree/main/elevator-management/class-methods)
 
 #### Relationships
-+ [R1]
++ [[R1]]
 + [R2]
 + [R3]
 + [R4]
