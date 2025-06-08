@@ -66,15 +66,21 @@
 
 ---
 
-## Eternal Domains
+## Tanslation Notes
 
-#### [Vessel]
-
-#### [Gate]
-
-#### [Culvert]
-
-#### [Valve]
+#### [[Translation Considerations]]
 
 ---
+## Eternal Entities
 
+#### [Vessel - UI Domain]
+
+#### [Gate - PIO Domain]
+
+#### [Culvert PIO Domain]
+
+#### [Valve - PIO Domain]
+
+#### [Operator - UI Domain]
+
+---
