@@ -1,38 +1,28 @@
-All models, technical notes, background documents and other documentation are organized in this document register.
 
-## Document ID
+## Overview
 
-For tracking and reference purposes, every document has a unique document identifier. This identifier remains valid regardless of configuration management system organization, path name or web location.
+This repository specified a Wets-Case-Study system using the Shlaer-Mellor (S-M) Method and its associated models. This Roadmap is intended to help identify where those components are located in this repository and provide an explanation of the conventions used in this application of the method. It assumes the reader is familiar with the S-M Method and its primary models:
 
-To make the table easy to read in this wiki we show only the document number (#) and not the full document id. 
+* System Domain Diagram
+* Domain/Subsystem Class Model
+* Class State Model
+* State Activity Model
+* External Entity Specification
 
-The prefix for all documents in the WETS (Water Elevation Transport System) Case Study is:  `mint.wets.<doc_type>.<num>`
+## System Domain Diagram
 
-The available "doc_type" values are Technical Note (tn) and Technical Document (td). So the first Technical note in the Wets Case Study would have a document identifier of: `mint.wets.tn.1` and so forth.
+The Wets-Case-Study system consists of one domain, the Wets-Management domain. A link to the <u>System Domain Diagram</u> will be available in the right panel of the repository wiki.
 
-## Technical Notes
+## Domain/Subsystem Class Model
 
-Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
+The Wets-Management domain consists of one subsystem, the Wets subsystem. This subsystem has a class model in both a textual and a diagram format. It also has additional, explanatory information in a third format. The textual format of the model is always the formal, primary source. The diagram format is derived from the textual format when indicated, otherwise it is created manually. The models and additional explanations are located in the following locations.
 
-| #   | Title | Author | Source | Display |
-| :-: | :---- | :----- | :------- | :----------- |
-| tn.1   | [Simple Wets Requirements Part 1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.1.pdf) | Mike Lee | Keynote | PDF |
-| tn.2   | [Simple Wets Requirements Part 2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.2.pdf) | Mike Lee | Keynote | PDF | 
-| tn.3   | [Simple Wets Requirements Part 3](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.3.pdf) | Mike Lee | Keynote | PDF | 
-     
+* **Textual**: Located in the wets.xcm file in the repository codeline
+* **Diagram**: Accessed via <u>Wets Class Diagram</u> link in the right panel of the repository wiki in the “WETS Information” section. This diagram is derived from the textual format.
+* **Explanatory**: 
+	Accessed via the &lt;<u>class name&gt;</u> link and the &lt;<u>relationship&gt;</u> link in the right panel of the repository wiki in the “Classes” section
 
-## Technical Documents
+	
+NOTE1: The *analysis type* of a class attribute can be defined in either the Textual/Diagram content or the Explanatory content, so consider both sources.
 
-Documents are under formal review. Typically these are incorporated into code artifacts.
-
-For class models, the **Other** column shows the relationship numbering range.
-
-| #   | Title | Author | Source | Display |
-| :-: | :---- | :----- | :------- | :----------- |
-| td.1   | [Wets Class Information Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-im.pdf) | Mike Lee | .xcm text file | PDF |
-| td.2   | [Wets Class Communication Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) | Mike Lee | Keynote | PDF | 
-| td.3   | [Wets State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf) | Mike Lee | Keynote | PDF | 
-| td.4   | [Transit Lane State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane/TransitLaneStateModel.pdf) | Mike Lee | Keynote | PDF | 
-| td.5   | [Transit Lane Gate State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane-gate/TransitLaneGateStateModel.pdf) | Mike Lee | Keynote | PDF |
-
-  
+NOTE2: The set of legal values for an enumerated type are listed in the Explanatory content.
