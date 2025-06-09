@@ -66,9 +66,9 @@
 
 ---
 
-## Tanslation Notes
+## Hitchiker's Guide
 
-#### [[Translation Considerations]]
+#### [[Roadmap]]
 
 ---
 ## Eternal Entities
