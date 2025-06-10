@@ -1,7 +1,7 @@
 
 ## Introduction
 
-This repository specifies a Wets-Case-Study system using the Shlaer-Mellor (S-M) Method and its associated models and supporting documentation. This Roadmap is intended to help identify where those items are located in this repository and provide an explanation of the conventions used in this application of the method. It assumes the reader is familiar with the S-M Method and its primary models:
+This repository specifies a Wets-Case-Study system using the Shlaer-Mellor (S-M) Method and its associated models and supporting documentation. This Roadmap is intended to help identify where those items are located in this repository and provide an explanation of the conventions used in this application of the method. It assumes the reader is familiar with the S-M Method and its primary deliverables:
 
 * System Domain Diagram
 * Domain/Subsystem Class Model
@@ -16,7 +16,7 @@ The Wets-Case-Study system consists of one domain, the Wets-Management domain. A
 
 ## Domain/Subsystem Class Model
 
-The Wets-Management domain consists of one subsystem, the Wets subsystem. This subsystem has a class model in both a textual and a diagram format. It also has separate, explanatory documentation for the contents of this models. The textual format of the model is always the formal, primary source. The diagram format is generated from the textual format. The models and Associated documentation are located in the following locations.
+The Wets-Management domain consists of one subsystem, the Wets subsystem. This subsystem has a class model in both a textual and a diagram format. It also has separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is generated from the textual format. The models and associated documentation are found in the following locations.
 
 * **Textual Model**: Located in the wets.xcm file in the repository codeline.
 * **Model Diagram**: Accessed via the  <u>Wets Class Diagram</u> link in the right panel of the repository wiki in the “WETS Information” section. 
@@ -27,3 +27,10 @@ The Wets-Management domain consists of one subsystem, the Wets subsystem. This s
 NOTE1: The *analysis type* of a class attribute can be defined in either the Textual/Diagram content or the Documentation content, so consider both sources.
 
 NOTE2: The set of legal values for an enumerated type are listed in the Documentation content.
+
+## Class State Model
+
+For each active class in a domain, there is a class state model which specifies the behavior of that class. The class state model exisits in both a textual and a diagram format. There is no separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is curreltly manually created for this model. It may be generated from the textual format in the future. The models are found in the following locations.
+
+* **Textual Model**: Located in the &lt;class name&gt;.xsm file in the repository codeline.
+* **Model Diagram**: Accessed via the  <u>Class Name</u> link in the right panel of the repository wiki in the “Class State Models” section. 
