@@ -12,11 +12,11 @@ This repository specifies a Wets-Case-Study system using the Shlaer-Mellor (S-M)
 
 ## System Domain Diagram
 
-The Wets-Case-Study system consists of one domain, the Wets-Management domain. A link to the <u>System Domain Diagram</u> will be available in the right panel of the repository repository wiki at a future date.
+The Wets-Case-Study system consists of one domain, the Wets-Management domain. A link to the <u>System Domain Diagram</u> will be available in the right panel of the repository wiki at a future date.
 
 ## Domain/Subsystem Class Model
 
-The Wets-Management domain consists of one subsystem, the Wets subsystem. This subsystem has a class model in both a textual and a diagram format. It also has separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is generated from the textual format. The models and associated documentation are found in the following locations.
+The Wets-Management domain consists of one subsystem, the Wets subsystem. This subsystem has a class model in both a textual and a diagram format. It also has separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is generated from the textual format for this model. The models and associated documentation are found in the following locations.
 
 * **Textual Model**: Located in the wets.xcm file in the repository codeline.
 * **Model Diagram**: Accessed via the  <u>Wets Class Diagram</u> link in the right panel of the repository wiki in the “WETS Information” section. 
@@ -30,7 +30,7 @@ NOTE2: The set of legal values for an enumerated type are listed in the Document
 
 ## Class State Model
 
-For each active class in a domain, there is a class state model which specifies the behavior of that class. This model exisits in both a textual and a diagram format. There is no separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is curreltly manually created for this model. It may be generated from the textual format in the future. The models are found in the following locations.
+For each active class in a domain, there is a class state model which specifies the behavior of that class. This model exisits in both a textual and a diagram format. There is no separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is currently created manually for this model. It can be generated from the textual format in the future. The models are found in the following locations.
 
 * **Textual Model**: Located in the &lt;class name&gt;.xsm file in the repository codeline.
 * **Model Diagram**: Accessed via the  <u>Class Name</u> link in the right panel of the repository wiki in the “Class State Models” section. 
@@ -52,7 +52,20 @@ This diagram shows how the Class State Models interact with eachother via events
 
 This model specifies the computing done in each State in a State Model. It uses the Scrall action Language and exists in textual format only.
 
-* **Textual Model**: Located in the "activity" section of the  &lt;class name&gt;.xsm file in the repository codeline.
+* **Textual Model**: Located in the "activity" section of the associated  &lt;class name&gt;.xsm file in the repository codeline.
 * **Model Documentation**: The intended logic behind the computing specified in this activity is documented in Scrall comments.
 
 NOTE: All the state activities for a given State Model are in the one .xsm file for that State Model.
+
+## External Entity Specifications
+
+External entities represent entities outside the scope of a domain that the domain needs to interact with. Here are the conventions followed for specifying those interactions.
+
+* All interactions with external entities are via events generated to, and received from, these external entities in State models. 
+* These events signatures are specified exactly as event signatures for events within the domain.
+* Outgoing EE events are identified in Scrall by having the recipient of the event specified in all capital letters.
+* Outgoing EE events provide a unique identifier for the specific EE they are addressing. The bridging operation knows how to do the instance mapping across domains.
+* Incoming EE events are identified as coming from EEs in the Class Collaboration Diagram.
+* Incoming EE events either have the 
+* Static EE instances are configuted to address their event to the corresponding static Class instance. 
+* Dynamic EE instances know in advance which Class instance to address their events to and provides a unique identifier in the event that allows the Class instance to reply.
