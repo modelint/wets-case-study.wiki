@@ -30,13 +30,29 @@ NOTE2: The set of legal values for an enumerated type are listed in the Document
 
 ## Class State Model
 
-For each active class in a domain, there is a class state model which specifies the behavior of that class. The class state model exisits in both a textual and a diagram format. There is no separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is curreltly manually created for this model. It may be generated from the textual format in the future. The models are found in the following locations.
+For each active class in a domain, there is a class state model which specifies the behavior of that class. This model exisits in both a textual and a diagram format. There is no separate documentation for the contents of this model. The textual format of the model is always the formal, primary source. The diagram format is curreltly manually created for this model. It may be generated from the textual format in the future. The models are found in the following locations.
 
 * **Textual Model**: Located in the &lt;class name&gt;.xsm file in the repository codeline.
 * **Model Diagram**: Accessed via the  <u>Class Name</u> link in the right panel of the repository wiki in the “Class State Models” section. 
 
+NOTE: The "transitions" section in a .xsm file following a "state" section is basically a row of the state transition table for this state model with the following conventions:
+
+* event > state : indicates a transition to that state from this state when that event is received
+* event > : indicates an "ignore" this event when received in this state
+* missing event : indicates the missing event "can't happen" in this state 
+
+
 ## Class Collaboration Diagram
 
-This diagram shows how the Class State Models interact with eachother via events. It is a derived from the Class State Models. It is found in the following location.
+This diagram shows how the Class State Models interact with eachother via events. It is a derived from the Class State Models and manually created. It is found in the following location.
 
 * **Collaboration Diagram**: Accessed via the  <u>Wets Class Collaboration Diagram</u> link in the right panel of the repository wiki in the “WETS Behavior” section.
+
+## State Activity Model
+
+This model specifies the computing done in each State in a State Model. It uses the Scrall action Language and exists in textual format only.
+
+* **Textual Model**: Located in the "activity" section of the  &lt;class name&gt;.xsm file in the repository codeline.
+* **Model Documentation**: The intended logic behind the computing specified in this activity is documented in Scrall comments.
+
+NOTE: All the state activities for a given State Model are in the one .xsm file for that State Model.
