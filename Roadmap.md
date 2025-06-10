@@ -34,3 +34,9 @@ For each active class in a domain, there is a class state model which specifies 
 
 * **Textual Model**: Located in the &lt;class name&gt;.xsm file in the repository codeline.
 * **Model Diagram**: Accessed via the  <u>Class Name</u> link in the right panel of the repository wiki in the “Class State Models” section. 
+
+## Class Collaboration Diagram
+
+This diagram shows how the Class State Models interact with eachother via events. It is a derived from the Class State Models. It is found in the following location.
+
+* **Collaboration Diagram**: Accessed via the  <u>Wets Class Collaboration Diagram</u> link in the right panel of the repository wiki in the “WETS Behavior” section.
