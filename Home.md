@@ -1,4 +1,4 @@
-## Welcome to the WETS wiki
+## Welcome to the WETS Case Study wiki
 
 This repository contains a case study for controlling a simple **Water Elevation Transit System** (WETS). Its primary purpose is to provide a simple example of applying the Shlaer-Mellor Method that produces models that can be translated into an implementation.
 
