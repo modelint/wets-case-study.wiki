@@ -1,12 +1,13 @@
-# Testing Considerations
+# WETS Testing Considerations
 
 
 |   |   |
 |:---|:---|
 |Document| mint.wets.tn.4 |
 | Author | Mike Lee |
-|Version|0.1
-|Date|June 24, 2025
+|Creation Date|June 24, 2025
+|Version|0.2
+|Late Update|June 24, 2025
 
 ## System Overview
 The Wets-Case-Study 1.x, is a simple, 1 domain system that can be characterized by the following configuration and processing capabilities:
@@ -54,7 +55,7 @@ The minimum configuration for an operative Wets is 1 Transit Lane and 2 Transit 
 * **Configuration Possibilities = 9**
 
 ###Execution Paths
-Note that the execution paths for a Transfer Request differ based on the availability of a Transit Lane. Also note that not all the execution paths are dependent on (access) __the system configuration of Transit Lanes and Transit Lane Gates. 
+Note that the execution paths for a Transfer Request differ based on the availability of a Transit Lane. Also note that not all the execution paths are dependent on (access) the system configuration of Transit Lanes and Transit Lane Gates. 
 
 * _Transfer Request_ with available Transit Lane
     * Requested Direction => 2
@@ -72,7 +73,7 @@ Note that the execution paths for a Transfer Request differ based on the availab
 
 ###Total Number of Test Cases
 
-The total number of test cases required for our strategy is the number of System Configuration possibilities multiplied by the number of Transfer Request with available Transit Lane execution paths plus the number of Transfer Requests with no available Transit lane execution paths plus the number of Remove Request execution paths.
+The total number of test cases required for our strategy is the number of System Configuration possibilities (9) multiplied by the number of Transfer Request with available Transit Lane execution paths (4) plus the number of Transfer Requests with no available Transit lane execution paths (1) plus the number of Remove Request execution paths (2).
 
 Total Test Cases = 9*4+1+2 = 39
 

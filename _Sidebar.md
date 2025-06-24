@@ -1,5 +1,6 @@
-### [[Content Overview]]
----
+## Overview
+
+### [[Roadmap]]
 
 ### [[Domains]]
 
@@ -64,17 +65,13 @@
 
 #### [Transit Lane Gate](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane-gate/TransitLaneGateStateModel.pdf)
 
----
+
 
 ## Testing
----
-#### [[Testing Considerations]]
-## Hitchiker's Guide
 
-#### [[Roadmap]]
-
+### [[Testing Considerations]]
 ---
-## Eternal Entities
+### Eternal Entities
 
 #### [Vessel - UI Domain]
 
