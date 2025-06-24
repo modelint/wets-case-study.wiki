@@ -4,6 +4,6 @@ This repository contains a case study for controlling a simple **Water Elevation
 
 **Current Status (June, 24, 2025)**
 
-All of the models and specification necessary for translation and testing have been completed and internally reviewed as Release 1.0. 
+All of the models and specification necessary for translation and testing have been completed and internally reviewed as Release 1.x. 
 
 The wiki still has a few missing parts, but nothing critical for translation.
