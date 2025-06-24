@@ -66,6 +66,9 @@
 
 ---
 
+## Testing
+---
+#### [[Testing Considerations]]
 ## Hitchiker's Guide
 
 #### [[Roadmap]]
