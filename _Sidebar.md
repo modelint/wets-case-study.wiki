@@ -1,12 +1,12 @@
-## Overview
+## WETS Case Study Overview
 
 ### [[Roadmap]]
 
-### [[Domains]]
+### [[System Domain Chart]]
 
 ---
 
-## Water Elevation Transport System (WETS) Domain
+## WETS Domain
 
 #### [[Document Register]]
 
@@ -20,7 +20,7 @@
 
 ---
 
-### WETS Information
+### WETS Domain Information
 
 #### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-im.pdf)
 
@@ -51,7 +51,7 @@
 
 ---
 
-### WETS Behavior
+### WETS Domain Behavior
 
 #### [Wets Class Collaboration Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf)
 
@@ -67,7 +67,7 @@
 
 
 
-## Testing
+## WETS Domain Testing
 
 ### [[Testing Considerations]]
 ---
