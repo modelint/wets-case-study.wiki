@@ -71,16 +71,15 @@
 
 ### [[Testing Considerations]]
 ---
-### Eternal Entities
+### Eternal Entity Behavior
 
-#### [Vessel - UI Domain]
+#### [[Vessel EE-UI Domain]]]
 
-#### [Gate - PIO Domain]
+#### [[Gate EE-PIO Domain]]
 
-#### [Culvert PIO Domain]
+#### [[Culvert EE-PIO Domain]]
 
-#### [Valve - PIO Domain]
+#### [[Valve EE-PIO Domain]]
 
-#### [Operator - UI Domain]
 
 ---
