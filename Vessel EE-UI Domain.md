@@ -1,14 +1,14 @@
-# Vessel EE - UI Domain
-This specifies the behavior to be simulated for the Vessel External Entity during testing. All interactions are event based.
 
-## On Input to EE
+This describes the behavior this External Entity is to exhibit in testing. All interactions are event based. Events from this EE are generated either in response to an input event or are scripted in the test script.
+
+## Response to Inputs to EE
 * Request Granted (vessel license) => Do nothing
 
 * Request Denied (vessel license) => Do nothing
 
 * Transfer Completed (vessel License) Do nothnig
 
-## Possible Simulation Outputs from EE
+## Possible Scripted Outputs from EE
 * Transfer Request (new license, direction)
     * vessel license = valid vessel license
     * direction = up or down
