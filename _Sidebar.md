@@ -73,7 +73,7 @@
 ---
 ### Eternal Entity Behavior
 
-#### [[Vessel EE-UI Domain]]]
+#### [[Vessel EE-UI Domain]]
 
 #### [[Gate EE-PIO Domain]]
 
