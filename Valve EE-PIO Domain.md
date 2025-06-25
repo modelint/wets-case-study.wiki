@@ -6,8 +6,6 @@ This describes the behavior this External Entity is to exhibit in testing. All i
 
 * Close Valve (valv name) => Generate Valve closed to gate name
 
-* Transfer Completed (vessel License) => Do nothnig
-
 ## Possible Scripted Outputs from EE
 * Valve opened () to desired Transit Lane Gate
 

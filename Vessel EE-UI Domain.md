@@ -6,7 +6,7 @@ This describes the behavior this External Entity is to exhibit in testing. All i
 
 * Request Denied (vessel license) => Do nothing
 
-* Transfer Completed (vessel License) Do nothnig
+* Transfer Completed (vessel license) => Do nothing
 
 ## Possible Scripted Outputs from EE
 * Transfer Request (new license, direction)

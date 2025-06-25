@@ -4,7 +4,7 @@ This describes the behavior this External Entity is to exhibit in testing. All i
 ## Response to Inputs to EE
 * Open Gate (Gate name) => Generate Gate opened to associated Transit Lane Gate
 
-* Close Gate (Gate name) => Generate Gate closed associated Transit Lane Gate
+* Close Gate (Gate name) => Generate Gate closed toassociated Transit Lane Gate
 
 ## Possible Scripted Outputs from EE
 * Valve opened () to desired Transit Lane Gate
