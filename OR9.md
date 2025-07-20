@@ -1,4 +1,4 @@
-## OR9 / 1c:1c
+## OR9
 
 [[Waiting Vessel]] arrived later than _zero or one_ [[Waiting Vessel]]
 

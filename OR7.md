@@ -1,4 +1,4 @@
-## OR7 / 1c:1c
+## OR7
 
 [[Transit Lane Gate]] is upstream of _zero or one_ [[Transit Lane Gate]]
 
