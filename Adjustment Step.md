@@ -15,11 +15,11 @@ The direction of the water level adjustment this step does.
 
 **Type:** Enumeration (raise, lower) 
 
-**- Adjustment step**
+**- Step number**
 
 The position of this step in the sequence of steps required to raise or lower the water level of a Transit Lane.
 
 **Type:** Positive integer 
 
 ### Identifiers
-1. Transit lane + Adjustment direction + Adjustmsnt Step
+1. Transit lane + Adjustment direction + Step number
