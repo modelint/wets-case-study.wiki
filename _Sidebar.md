@@ -25,6 +25,8 @@
 #### [Wets Class Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-im.pdf)
 
 #### Classes
++ [[Active Gate]]
++ [[Active Step]]
 + [[Adjustment Step]]
 + [[Assigned-Vessel]]
 + [[Culvert]]
