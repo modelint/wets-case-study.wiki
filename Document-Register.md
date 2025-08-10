@@ -33,7 +33,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | :-: | :---- | :----- | :------- | :----------- |
 | td.1   | [Wets Class Information Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-im.pdf) | Mike Lee | .xcm text file | PDF |
 | td.2   | [Wets Class Communication Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/class-model/wets-ocm.pdf) | Mike Lee | Keynote | PDF | 
-| td.3   | [Wets State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/Wets/WetsStateModel.pdf) | Mike Lee | Keynote | PDF | 
+| td.3   | [Wets State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/wets/WetsStateModel.pdf) | Mike Lee | Keynote | PDF | 
 | td.4   | [Transit Lane State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane/TransitLaneStateModel.pdf) | Mike Lee | Keynote | PDF | 
 | td.5   | [Transit Lane Gate State Model Diagram](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/state-machines/transit-lane-gate/TransitLaneGateStateModel.pdf) | Mike Lee | Keynote | PDF |
 
