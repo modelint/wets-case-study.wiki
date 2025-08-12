@@ -13,7 +13,7 @@ See [Class Collaboration Diagram](https://github.com/modelint/wets-case-study/bl
 
 The direction of the water level adjustment this step does.
 
-**Type:** Enumeration (raise, lower) 
+**Type:** Enumeration (up, down) 
 
 **- Step number**
 
