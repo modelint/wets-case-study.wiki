@@ -6,17 +6,18 @@
 |Document| mint.wets.tn.4 |
 | Author | Mike Lee |
 |Creation Date|June 24, 2025
-|Version|0.3
-|Late Update|June 25, 2025
+|Version|0.4
+|Late Update|September 16, 2025
 
 ## System Overview
 The Wets-Case-Study 1.x, is a simple, 1 domain system that can be characterized by the following configuration and processing capabilities:
 
 * The Domain can be configured to have one-to-many Transit Lanes and two-to many Transit Lane Gates per Transit Lane. 
 
-* All processing that occurs in the domain is in response to one of two external events received from a Vessel:
-    * Transfer request (new license, direction)
+* All processing that occurs in the domain is in response to two external events received from a Vessel and one internal event generated when a transfer completes:
     * Removal request (old license)
+    * Transfer request (new license, direction)
+    * Transfer completed (free transit lane, completed license)
 
 The details of the processing are described below.
 
@@ -32,7 +33,7 @@ The details of the processing are described below.
 
 
     * If there is not an available Transit Lane, the Vessel is put in a waiting queue until a Transit Lane becomes available. 
-* When a **Transfer request** completes, there will either be one or more Waiting Vessels queued for a free Transit Lane or not.
+* When a **Transfer completedt** is received, there will either be one or more Waiting Vessels queued for a free Transit Lane or not.
     * If there are no Waiting Vessels queued, the Domain stops processing and waits for the next external event.
     * If there are one or more Waiting Vessels queued, the Domain contines to process by allocating a Waiting Vessel to the newly freed Transit Lane on a first-come, first-serve basis.
 
@@ -56,53 +57,59 @@ The minimum configuration for an operative Wets is 1 Transit Lane and 2 Transit 
 
 ### Execution Paths
 Note that the execution paths for a Transfer Request differ based on the availability of a Transit Lane. Also note that not all the execution paths are dependent on (access) the system configuration of Transit Lanes and Transit Lane Gates. 
+  
+* _Remove request_
+    * Vessel Waiting => 2
+        * Yes/No
+    * **Execution Paths = 2** (Inependent of configuration)
 
-* _Transfer Request_ with available Transit Lane
+* _Transfer request_ with available Transit Lane
     * Requested Direction => 2
         * Up/Down
     * Water Level Adjustment => 2
         * Yes/No
     * **Execution Paths = 4** (Dependent on configuration)
-* _Transfer Request_ with no available Transit Lane
+
+* _Transfer request_ with no available Transit Lane
     * **Execution Path = 1** (Inependent of configuration)
     
-* _Remove Request_
-    * Vessel Waiting => 2
-        * Yes/No
+* _Transfer completed_
+    * Vessel Waiting Direction => 2
+        * Up/Down
     * **Execution Paths = 2** (Inependent of configuration)
 
 ### Total Number of Test Cases
 
-The total number of test cases required for our strategy is the number of System Configuration possibilities (9) multiplied by the number of Transfer Request with available Transit Lane execution paths (4) plus the number of Transfer Requests with no available Transit lane execution paths (1) plus the number of Remove Request execution paths (2).
+The total number of test cases required for our strategy is the number of System Configuration possibilities (9) multiplied by the number of Transfer Request with available Transit Lane execution paths (4) plus the number of Transfer Requests with no available Transit lane execution paths (1) plus the number of Remove Request execution paths (2) plus the number of Transfer completed execution paths (2).
 
-Total Test Cases = 9*4+1+2 = 39
+Total Test Cases = 9*4+1+2+2 = 41
 
 ## Initial Test Cases
 
-### Transfer Request Tests (5)
+The initial tests will cover all the execution paths each with the same number of Transit Lanes and Transit Lane Gates.
+### Transfer request Tests (5)
 
 
-| # TLs |     # TLGs  | TL Available | Direction | Available|Waiting|
-|:---------------: |:---------------:|:-------------:|:-:|:-:|:-:|
-|3|4|No|NA|NA|NA|
-|3|4|Yes|Up|Up|Yes|
-|3|4|Yes|Up|Down|NA
-|3|4|Yes|Down|Up|NA
-|3|4|Yes|Down|Down|Yes
+| Transit Lane Available | Request Direction | Available TL Direction| 
+|:-------------:|:-:|:-:|
+|No|NA|NA|
+|Yes|Up|Up|
+|Yes|Up|Down|
+|Yes|Down|Up|
+|Yes|Down|Down|
 
 
-### Remove Request Tests (2)
+### Remove request Tests (2)
 
-| # TLs |     # TLGs  | Matching Vessel Waiting  
-|:---------------: |:---------------:|:-------------:|
-|2|3|No|
-|2|3|Yes|
+| Matching Vessel Waiting  
+|:-------------:|
+|No|
+|Yes|
 
+### Transfer completed Tests (2)
 
-**Table Column Legend**
+| Vessel Waiting Direction
+|:-------------:|
+|Up|
+|Down|
 
-* TLs = Transit Lanes
-* TLGs = Transit Lane Gates
-* Direction = Transfer direction of request
-* Available = Available transfer direction of Transit Lane
-* Waiting = Waiting Vessel available when initial Transfer Request completed
