@@ -6,8 +6,8 @@
 |Document| mint.wets.tn.4 |
 | Author | Mike Lee |
 |Creation Date|June 24, 2025
-|Version|0.5
-|Late Update|September 20, 2025
+|Version|0.6
+|Late Update|September 22, 2025
 
 ## System Overview
 The Wets-Case-Study 1.x, is a simple, 1 domain system that can be characterized by the following configuration and processing capabilities:
@@ -65,48 +65,42 @@ The minimum configuration for an operative Wets is 1 Transit Lane and 2 Transit 
 * **Configuration Possibilities = 9**
 
 ### Execution Paths
-Note that the execution paths for a Transfer Request differ based on the availability of a Transit Lane. Also note that not all the execution paths are dependent on (access) the system configuration of Transit Lanes and Transit Lane Gates. 
+This section identifies branching conditions encountered in the Wets state model activities for each of the system stimulation events and from these calculates the number of possible execution paths through these activities. Note that some of the branching conditions are dependent on (need to acces) configuration data and some do not. 
   
 * **Remove request**
-    * Branching Condition: Vessel requesting removal exists 
-    * Branching Values: Yes/No (2)
-
+    * Branching Condition: Vessel requesting removal exists => Yes/No
     * **Execution Paths = 2** (Inependent of configuration)
 
-* **Transfer request** with available Transit Lane
-    * Branching Condition: _Requested Vessel direction_
-    * Branching Values: Up/Down (2)
-    * Branching Condition: _Water level adjustment required_ 
-    * Branching Values: Yes/No (2)
-
+* **Transfer request** from new Vessel with available Transit Lane
+    * Branching Condition: _Requesting Vessel direction_ => Up/Down
+    * Branching Condition: _Water level adjustment required_ => Yes/No
     * **Execution Paths = 4** (Dependent on configuration)
 
-* **Transfer request** with no available Transit Lane
+* **Transfer request** from a new vessel with no available Transit Lane
     * **Execution Path = 1** (Inependent of configuration)
 
-* **Transfer request** pre-existing Vessel
+* **Transfer request** from existing Vessel
     * **Execution Path = 1** (Inependent of configuration)
-    * 
+
 * **Transfer completed**
-    * Branching Condition: _Waiting Vessel exists_
-    * Branching Values: No (1)
-    * Branching Value: Yes (1)
-        * Branching Condition: _Requested Vessel direction_ 
-        * Branching Values: Yes/No (2)
+    * Branching Condition: _Waiting Vessel exists_ => Yes/No
+    * Branching Value: No 
+    * Branching Value: Yes
+    * Branching Condition: _Requested Vessel direction_ => Up/Down
 
     * **Execution Paths = 3** (Inependent of configuration)
 
 ### Total Number of Test Cases
 
-The total number of test cases required for our strategy is the number of System Configuration possibilities (9) multiplied by the sum of the execution paths that are configuration delendent (4) plus the sum of the execution paths that are independent of the configuration (6).
+The total number of test cases required for our strategy is the number of System Configuration possibilities (9) multiplied by the sum of the execution paths that are configuration delendent (4) plus the sum of the execution paths that are independent of the configuration (7).
 
 Total Test Cases = 9*4+7 = 43
 
-## Initial Test Cases
+## Coverage Test Cases
 
-The initial tests will cover all the execution paths each with the same number of Transit Lanes and Transit Lane Gates.
+These test cases cover all of the model execution paths, independent of the configuration. 
+
 ### Transfer request Tests (6)
-
 
 | Test# | Transit Lane Available | Request Direction | Available TL Direction| Pre-Existing Vessel |
 |:-------------:|:-:|:-:|:-:|:-:|
@@ -124,10 +118,12 @@ The initial tests will cover all the execution paths each with the same number o
 |7|No|
 |8|Yes|
 
-### Transfer completed Tests (2)
+### Transfer completed Tests (3)
 
-| Test# | Vessel Waiting Direction
-|:-------------:|:-:|
-|9|Up|
-|10|Down|
+| Test# | Vessel Waiting | Direction |
+|:-------------:|:-:|:-:|
+|9|Yes|Up|
+|10|Yes|Down|
+|11| No | NA |
 
+Note that Test #11 can be accomplished in the context of Tests #2 through 5 as long as when that test completes, there are no Waiting Vessels.
