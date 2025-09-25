@@ -6,8 +6,8 @@
 |Document| mint.wets.tn.4 |
 | Author | Mike Lee |
 |Creation Date|June 24, 2025
-|Version|0.6
-|Late Update|September 22, 2025
+|Version|0.7
+|Late Update|September 24, 2025
 
 ## System Overview
 The Wets-Case-Study 1.x, is a simple, 1 domain system that can be characterized by the following configuration and processing capabilities:
@@ -30,7 +30,9 @@ The Wets-Case-Study 1.x, is a simple, 1 domain system that can be characterized 
         * There will either be one or more Transit Lanes with the correct water level for the transfer direction requested by the Vessel or not.
             * If there is one or more Transit Lanes with the correct water level, one will be arbitrarily chosen and an Assigned Vessel will be created and associated with it. 
             * If there isn't one with the correct water level, one will be arbitrarily chosen and an Assigned Vessel will be created and associated with it. Later in the processing, the water level in that Transit Lane will need to be adjusted.
-        * The Assigned Vessel is associated with the first Transit Lane Gate of the Transit Lane going in the direction requested by the Vessel. 
+        * The Assigned Vessel is either going up or down the Transit Lane.
+            * If it is going up, it is assigned to the lowest Transit Lane Gate. 
+            * If it is going down, it is assigned to the highest Transit Lane Gate.
         * The transfer of the Assigned Vessel is initiated and runs to completion.
 
     * If there is not an available Transit Lane, a Waiting Vessel is created and put in a first-come-first-served queue until a Transit Lane becomes available. 
@@ -41,7 +43,9 @@ The Wets-Case-Study 1.x, is a simple, 1 domain system that can be characterized 
     * If there are no Waiting Vessels queued, the Domain stops processing and waits for the next external event.
     * If there are one or more Waiting Vessels queued, the Domain will:
         * Migrate the first Waiting Vessel in the queue to an Assigned Vessel and associate it with the newly freed Transit Lane.
-        * The Assigned Vessel is associated with the first Transit Lane Gate of that Transit Lane going in the direction requested by the Vessel. 
+        * The Assigned Vessel is either going up or down the Transit Lane.
+            * If it is going up, it is assigned to the lowest Transit Lane Gate. 
+            * If it is going down, it is assigned to the highest Transit Lane Gate.
     * The transfer of the Assigned Vessel is initiated and runs to completion.
 
 
@@ -84,11 +88,13 @@ This section identifies branching conditions encountered in the Wets state model
 
 * **Transfer completed**
     * Branching Condition: _Waiting Vessel exists_ => Yes/No
-    * Branching Value: No 
-    * Branching Value: Yes
+    * Branching Value: No => Nothing to do
+    * Branching Value: Yes => Check for Requested Vessel direction
     * Branching Condition: _Requested Vessel direction_ => Up/Down
 
     * **Execution Paths = 3** (Inependent of configuration)
+
+    **Note** that we are not concerned here with wether or not a water level addjustment will be required here. That is covered in the the Transder Request from new vehicle with available Transit lane tests.****
 
 ### Total Number of Test Cases
 
@@ -98,17 +104,17 @@ Total Test Cases = 9*4+7 = 43
 
 ## Coverage Test Cases
 
-These test cases cover all of the model execution paths, independent of the configuration. 
+The test cases dependent on the configuration (and hence needing to be run against multiple configurations) are noted with an asterisk on the test number. 
 
 ### Transfer request Tests (6)
 
 | Test# | Transit Lane Available | Request Direction | Available TL Direction| Pre-Existing Vessel |
 |:-------------:|:-:|:-:|:-:|:-:|
 |1|No|NA|NA|No|
-|2|Yes|Up|Up|No|
-|3|Yes|Up|Down|No|
-|4|Yes|Down|Up|No|
-|5|Yes|Down|Down|No|
+|2*|Yes|Up|Up|No|
+|3*|Yes|Up|Down|No|
+|4*|Yes|Down|Up|No|
+|5*|Yes|Down|Down|No|
 |6|NA|NA|NA|Yes|
 
 ### Remove request Tests (2)
@@ -120,10 +126,10 @@ These test cases cover all of the model execution paths, independent of the conf
 
 ### Transfer completed Tests (3)
 
-| Test# | Vessel Waiting | Direction |
+| Test# | Vessel Waiting | Request Direction |
 |:-------------:|:-:|:-:|
 |9|Yes|Up|
 |10|Yes|Down|
 |11| No | NA |
 
-Note that Test #11 can be accomplished in the context of Tests #2 through 5 as long as when that test completes, there are no Waiting Vessels.
+**Note** that Test #11 can be accomplished in the context of Tests #2 through 5 as long as when those tests complete, there are no Waiting Vessels.
