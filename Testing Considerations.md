@@ -6,8 +6,8 @@
 |Document| mint.wets.tn.4 |
 | Author | Mike Lee |
 |Creation Date|June 24, 2025
-|Version|0.8
-|Late Update|September 25, 2025
+|Version|0.9
+|Late Update|September 30, 2025
 
 ## System Overview
 The Wets-Case-Study 1.x, is a simple, 1 domain system that can be characterized by the following configuration and processing capabilities:

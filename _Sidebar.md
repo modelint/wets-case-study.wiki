@@ -77,8 +77,8 @@
 
 ### Testing Considerations
 
-#### [[Testing Considerations Document]]
-####  [[ Testing Considerations Presentation]]
+#### Document: [[Testing Considerations]]
+####  Presentation: [ Testing Considerations](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.6.pdf)
 ---
 ### Eternal Entity Testing Behavior
 
