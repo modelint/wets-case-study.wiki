@@ -75,7 +75,10 @@
 
 ## WETS Domain Testing
 
-### [[Testing Considerations]]
+### Testing Considerations
+
+#### [[Testing Considerations Document]]
+####  [[ Testing Considerations Presentation]]
 ---
 ### Eternal Entity Testing Behavior
 
