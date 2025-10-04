@@ -2,7 +2,7 @@
 
 ### [[Roadmap]]
 
-### [[System Domain Chart]]
+### [System Domain Chart](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/domain%20chart/wets-domain%20chart.pdf)
 
 ---
 
