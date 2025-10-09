@@ -1,17 +1,19 @@
+This describes the behavior this External Entity is to exhibit in testing. All interactions are event based. 
 
-This describes the behavior this External Entity is to exhibit in testing. All interactions are event based. Events from this EE are generated either in response to an input event or are scripted in the test script.
+## Events and Responses for EE Vessel
+* **Event to EE Vessel**: Move past gate (Vessel license, Gate name) 
+    * **Purpose**: Instruct the Vessel indicated by Vessel license to move past the gate indicated by Gate name.
+    * **Response**: Generate "Moved past gate" event to the Transit Lane Gate associated with Gate name.
 
-## Response to Inputs to EE
-* Request Granted (vessel license) => Do nothing
+* **Event to EE Vessel**: Request Granted (vessel license)
+    * **Purpose**: Inform the Vessel indicated by Vessel license that its previous request was granted.
+    * **Response**: None.
 
-* Request Denied (vessel license) => Do nothing
+* **Event to EE Vessel**: Request Denied (vessel license)
+    * **Purpose**: Inform the Vessel indicated by Vessel license that its previous request was denied.
+    * **Response**: None.
 
-* Transfer Completed (vessel license) => Do nothing
+* **Event to EE Vessel**: Transfer Completed (vessel license)
+    * **Purpose**: Inform the Vessel indicated by Vessel license that its transfer has been completed.
+    * **Response**: None.
 
-## Possible Scripted Outputs from EE
-* Transfer Request (new license, direction)
-    * vessel license = valid vessel license
-    * direction = up or down
-
-* Removal Request (old license)
-    * old license = previously submitted new license

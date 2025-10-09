@@ -1,13 +1,15 @@
 
-This describes the behavior this External Entity is to exhibit in testing. All interactions are event based. Events from this EE are generated either in response to an input event or are scripted in the test script.
+This describes the behavior this External Entity is to exhibit in testing. All interactions are event based. 
 
-## Response to Inputs to EE
-* Open Gate (Gate name) => Generate Gate opened to associated Transit Lane Gate
+## Events and Responses for EE Gate
+* **Event to EE Gate**: Open Gate (Gate name) 
+    * **Purpose**: Open the gate identified by Gate name
+    * **Response**: Generate "Gate opened" event to the Transit Lane Gate associated with Gate name.
 
-* Close Gate (Gate name) => Generate Gate closed toassociated Transit Lane Gate
+* **Event to EE Gate** Close Gate (Gate name)
+    * **Purpose**: Close the gate identified by Gate name
+    * **Response**: Generate "Gate closed" event to the Transit Lane Gate associated with Gate name.
 
-## Possible Scripted Outputs from EE
-* Valve opened () to desired Transit Lane Gate
 
-* Valve closed () to desired Transit Lane Gate
+
 
