@@ -1,7 +1,7 @@
 This describes the behavior this External Entity is to exhibit in testing. All interactions are event based. 
 
 ## Events and Responses for EE Vessel
-* **Event to EE Vessel**: Move past gate (Vessel license, Gate name) => Vessel
+* **Event to EE Vessel**: Move past gate (Vessel license, Gate name) => VESSEL
     * **Purpose**: Instruct the Vessel indicated by Vessel license to move past the gate indicated by Gate name.
     * **Response**: Generate "Moved past gate" event to the Transit Lane Gate associated with Gate name.
 
