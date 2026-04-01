@@ -22,8 +22,9 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | tn.4 | [[Testing Considerations]] |Mike Lee | Markdown | Wiki
 | tn.5   | [Water Level Adjustments](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.5.pdf) | Mike Lee | Keynote | PDF | 
 | tn.6   | [Testing Considerations Presentation](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.6.pdf) | Mike Lee | Keynote | PDF |    
-| tn.7   | [Analysis of Bridges & Wormhiles, Part 1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.7.pdf) | Mike Lee | Keynote | PDF |   
-| tn.8   | [Analysis of Bridges & Wormhiles, Part 2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.8.pdf) | Mike Lee | Keynote | PDF |  
+| tn.7   | [Analysis of Bridges & Wormholes, Part 1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.7.pdf) | Mike Lee | Keynote | PDF |   
+| tn.8   | [Analysis of Bridges & Wormholes, Part 2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.8.pdf) | Mike Lee | Keynote | PDF |  
+| tn.9   | [Analysis of Bridges & Wormholes, Part 3](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.9.pdf) | Mike Lee | Keynote | PDF |
 
 ## Technical Documents
 
