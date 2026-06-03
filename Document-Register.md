@@ -25,6 +25,8 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | tn.7   | [Analysis of Bridges & Wormholes, Part 1](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.7.pdf) | Mike Lee | Keynote | PDF |   
 | tn.8   | [Analysis of Bridges & Wormholes, Part 2](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.8.pdf) | Mike Lee | Keynote | PDF |  
 | tn.9   | [Analysis of Bridges & Wormholes, Part 3](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.9.pdf) | Mike Lee | Keynote | PDF |
+| tn.10   | [Analysis of Bridges & Wormholes, Part 4](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.10.pdf) | Mike Lee | Keynote | PDF |
+| tn.11   | [Annotated Bridges & Wormholes paper](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.11.pdf) | Mike Lee | PDF | PDF |
 
 ## Technical Documents
 
